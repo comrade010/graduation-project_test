@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>景区分时预约系统 - 登录注册</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="auth-shell">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xxl-11 col-xl-11 col-lg-12">
+        <div id="alertContainer"></div>
+        <div class="card auth-panel">
+          <div class="row g-0">
+            <div class="col-lg-5">
+              <section class="auth-hero h-100">
+                <h1>景区分时预约管理系统</h1>
+                <p>一个页面，清晰区分游客端与管理端。更舒展的排版和清晰的流程，让登录体验自然、从容。</p>
+
+                <div class="role-hint">
+                  <div class="role-hint-title">游客端</div>
+                  <small>浏览时段、提交预约、查看与取消个人预约</small>
+                </div>
+                <div class="role-hint">
+                  <div class="role-hint-title">管理端</div>
+                  <small>时段管理、流量控制、预约审核、数据统计</small>
+                </div>
+
+                <div class="mt-3 small">
+                  管理员：<strong>admin / admin123</strong><br>
+                  游客：<strong>tourist / admin123</strong>
+                </div>
+              </section>
+            </div>
+            <div class="col-lg-7">
+              <section class="auth-main">
+                <ul class="nav auth-tabs mb-3" id="authTab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-pane" type="button" role="tab">登录</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register-pane" type="button" role="tab">注册</button>
+                  </li>
+                </ul>
+
+                <div class="tab-content">
+                  <div class="tab-pane fade show active" id="login-pane" role="tabpanel">
+                    <div class="role-picker" id="rolePicker">
+                      <div class="role-card active" data-role="TOURIST">
+                        <div class="title">游客端登录</div>
+                        <div class="desc">预约与记录查询</div>
+                      </div>
+                      <div class="role-card" data-role="ADMIN">
+                        <div class="title">管理端登录</div>
+                        <div class="desc">后台审核与管理</div>
+                      </div>
+                    </div>
+
+                    <form id="loginForm" class="row g-4">
+                      <div class="col-12">
+                        <label class="form-label">用户名</label>
+                        <input type="text" class="form-control" id="loginUsername" required>
+                      </div>
+                      <div class="col-12">
+                        <label class="form-label">密码</label>
+                        <input type="password" class="form-control" id="loginPassword" required>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn btn-login text-white w-100">进入系统</button>
+                      </div>
+                    </form>
+                  </div>
+
+                  <div class="tab-pane fade" id="register-pane" role="tabpanel">
+                    <form id="registerForm" class="row g-4">
+                      <div class="col-md-6">
+                        <label class="form-label">用户名</label>
+                        <input type="text" class="form-control" id="regUsername" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label">姓名</label>
+                        <input type="text" class="form-control" id="regRealName" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label">手机号</label>
+                        <input type="text" class="form-control" id="regPhone" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label">密码</label>
+                        <input type="password" class="form-control" id="regPassword" required>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn btn-primary w-100">注册游客账号</button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/index.js"></script>
+</body>
+</html>
